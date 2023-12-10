@@ -6,8 +6,6 @@ For general details on the extension see [`README.md`](../../blob/main/README.md
 
 Step by step instructions how to release the [Resume YouTube Subs](https://github.com/michael-schaller/resume-youtube-subs) Chrome extension.
 
-## Steps
-
 1) Install the [`git`](https://git-scm.com/) and [`jq`](https://jqlang.github.io/jq/) tools. This only needs to be done once.  
    Under [Ubuntu](https://ubuntu.com)/[Debian](https://www.debian.org)/[Mint](https://linuxmint.com) Linux you can install them by running:
 
