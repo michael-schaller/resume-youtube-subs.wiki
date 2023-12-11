@@ -26,7 +26,7 @@ Step by step instructions how to release the [Resume YouTube Subs](https://githu
 1) Test the extension multiple times (at least 10 times each) for each supported configuration.  
    The supported configurations are:
 
-   Note: Don't forget to reload the locally unpacked extension before doing the tests.
+   Note: Don't forget to reload the locally unpacked extension and to remove older versions before doing the tests.
 
    1) Chrome stable + The YouTube subscriptions page in grid view.
    1) Chrome stable + The YouTube subscriptions page in list view.
@@ -61,7 +61,7 @@ Step by step instructions how to release the [Resume YouTube Subs](https://githu
 1) Push commit(s) and new version tag upstream.
 
    ```shell
-   git push origin --tags
+   git push origin && git push origin --tags
    ```
 
 1) Create a zip archive of the extension for the upload to the Chrome Web Store.
