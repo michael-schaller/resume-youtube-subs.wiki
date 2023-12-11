@@ -36,12 +36,24 @@ Step by step instructions how to release the [Resume YouTube Subs](https://githu
 
 1) Increase the extension version in `manifest.json`. The version number adheres to the [semantic versioning rules](https://semver.org/).
 
-1) Commit the changes after double checking that all new files (if there are any) are actually included in the commit(s).
+1) Review and commit the changes after double checking that all new files (if there are any) are actually included in the commit(s).
+
+   ```shell
+   git status
+   ```
+
+   ```shell
+   git diff --cached
+   ```
+
+   ```shell
+   git commit
+   ```
 
 1) Tag `HEAD` commit with the new version from `manifest.json`.
 
    ```shell
-   version=$(jq -r '.version' manifest.json) && git tag "v${version}" HEAD
+   version=$(jq -r '.version' manifest.json) && git tag -a -m "${version} release" "v${version}" HEAD
    ```
 
 1) Push commit(s) and new version tag upstream.
