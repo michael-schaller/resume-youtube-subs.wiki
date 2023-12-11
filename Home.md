@@ -26,6 +26,8 @@ Step by step instructions how to release the [Resume YouTube Subs](https://githu
 1) Test the extension multiple times (at least 10 times each) for each supported configuration.  
    The supported configurations are:
 
+   Note: Don't forget to reload the locally unpacked extension before doing the tests.
+
    1) Chrome stable + The YouTube subscriptions page in grid view.
    1) Chrome stable + The YouTube subscriptions page in list view.
 
