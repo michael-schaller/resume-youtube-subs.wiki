@@ -72,6 +72,14 @@ Step by step instructions how to release the [Resume YouTube Subs](https://githu
    version=$(jq -r '.version' manifest.json) && git archive -o "../resume-youtube-subs-${version}.zip" -9 "v${version}"
    ```
 
-1) Upload the zip archive to the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) via the `New item` button.
+1) Publish update
+
+   1) Go to the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole).
+   1) Click on `Items` (left side panel).
+   1) Click on the existing `Resume YouTube Subs` extension item.
+   1) Click on `Package` (left side bar).
+   1) Click on `Upload new package` and upload the new zip archive.
+   1) Review `Store listing` (left side bar) and use use the `Preview` (overflow menu next to `Submit for review`).
+   1) `Save draft` and `Submit for review`.
 
 1) Once the update of the extension is approved double check that the update actually is published.
