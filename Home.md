@@ -6,16 +6,24 @@ For general details on the extension see [`README.md`](../../blob/main/README.md
 
 Step by step instructions how to release the [Resume YouTube Subs](https://github.com/michael-schaller/resume-youtube-subs) Chrome extension.
 
-1) Install the [`git`](https://git-scm.com/) and [`jq`](https://jqlang.github.io/jq/) tools. This only needs to be done once.  
-   Under [Ubuntu](https://ubuntu.com)/[Debian](https://www.debian.org)/[Mint](https://linuxmint.com) Linux you can install them by running:
+1) The release instructions assume that the [`git`](https://git-scm.com/) tool is already installed and that you already have a local clone of the [`resume-youtube-subs` Chrome extension source code](https://github.com/michael-schaller/resume-youtube-subs).
+
+1) Install the [`jq`](https://jqlang.github.io/jq/) tool. This only needs to be done once.  
+   Under [Ubuntu](https://ubuntu.com)/[Debian](https://www.debian.org)/[Mint](https://linuxmint.com) Linux you can install it by running:
 
    ```shell
-   sudo apt install git jq
+   sudo apt install jq
    ```
 
 1) Change the working directory of your shell to the main directory of the extension code (the directory with `manifest.json`).
 
    Note: All commands are intended for the Bash shell under Linux.
+
+1) Double check that there are no newer upstream commits.
+
+   ```shell
+   git pull origin
+   ```
 
 1) Double check files for remaining TODOs that should be resolved as part of this release.
 
