@@ -31,10 +31,13 @@ Step by step instructions how to release the [Resume YouTube Subs](https://githu
    grep -rInH --exclude-dir=.git TODO .
    ```
 
-1) Test the extension multiple times (at least 10 times each) for each supported configuration.  
-   The supported configurations are:
+1) Test the extension multiple times over the course of several days for each supported configuration.  
 
-   Note: Don't forget to reload the locally unpacked extension and to remove older versions before doing the tests.
+   Note #1: Don't forget to reload the locally unpacked extension (the one with the `Dev` badge).
+   
+   Note #2: Don't forget to check the console logs for warnings and errors for both the service worker and content script. The service worker console logs can be accessed from the extension page under `Inspect views`. The content script console logs can be accessed by opening Chrome's DevTools on the YouTube subscriptions page opened by the extension (usually by pressing `F12` on page load). The console messages can then be filtered on the left side to only show the `content_script.js` messages.
+
+   The supported configurations are:
 
    1) Chrome stable + The YouTube subscriptions page in grid view.
    1) Chrome stable + The YouTube subscriptions page in list view.
